@@ -1,0 +1,3 @@
+[console_scripts]
+cmd_vel_pub = velocity_publisher.publisher_node:main
+

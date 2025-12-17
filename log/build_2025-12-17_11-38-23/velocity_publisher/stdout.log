@@ -1,0 +1,37 @@
+running egg_info
+creating build/velocity_publisher/velocity_publisher.egg-info
+writing build/velocity_publisher/velocity_publisher.egg-info/PKG-INFO
+writing dependency_links to build/velocity_publisher/velocity_publisher.egg-info/dependency_links.txt
+writing entry points to build/velocity_publisher/velocity_publisher.egg-info/entry_points.txt
+writing requirements to build/velocity_publisher/velocity_publisher.egg-info/requires.txt
+writing top-level names to build/velocity_publisher/velocity_publisher.egg-info/top_level.txt
+writing manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+reading manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+writing manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build
+creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib
+creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+copying velocity_publisher/publisher_node.py -> /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+copying velocity_publisher/__init__.py -> /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+running install
+running install_lib
+creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+copying /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher/publisher_node.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+copying /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher/__init__.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+byte-compiling /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher/publisher_node.py to publisher_node.cpython-310.pyc
+byte-compiling /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index
+creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index
+creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index/packages
+copying resource/velocity_publisher -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index/packages
+copying package.xml -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher
+creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher/launch
+copying launch/start_and_configure.launch.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher/launch
+running install_egg_info
+Copying build/velocity_publisher/velocity_publisher.egg-info to /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher-0.0.0-py3.10.egg-info
+running install_scripts
+Installing cmd_vel_pub script to /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/velocity_publisher
+writing list of installed files to '/home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/install.log'

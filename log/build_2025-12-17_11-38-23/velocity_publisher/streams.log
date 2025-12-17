@@ -1,0 +1,39 @@
+[0.395s] Invoking command in '/home/dere/humble_ws/src/velocity_publisher': PS1=[34mdere@acer[0m \W$ PYTHONPATH=/home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/velocity_publisher build --build-base /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build install --record /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/install.log --single-version-externally-managed install_data
+[0.550s] running egg_info
+[0.550s] creating build/velocity_publisher/velocity_publisher.egg-info
+[0.550s] writing build/velocity_publisher/velocity_publisher.egg-info/PKG-INFO
+[0.550s] writing dependency_links to build/velocity_publisher/velocity_publisher.egg-info/dependency_links.txt
+[0.551s] writing entry points to build/velocity_publisher/velocity_publisher.egg-info/entry_points.txt
+[0.551s] writing requirements to build/velocity_publisher/velocity_publisher.egg-info/requires.txt
+[0.551s] writing top-level names to build/velocity_publisher/velocity_publisher.egg-info/top_level.txt
+[0.551s] writing manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+[0.552s] reading manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+[0.553s] writing manifest file 'build/velocity_publisher/velocity_publisher.egg-info/SOURCES.txt'
+[0.553s] running build
+[0.553s] running build_py
+[0.553s] creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build
+[0.553s] creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib
+[0.553s] creating /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+[0.553s] copying velocity_publisher/publisher_node.py -> /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+[0.553s] copying velocity_publisher/__init__.py -> /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher
+[0.553s] running install
+[0.553s] running install_lib
+[0.554s] creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+[0.554s] copying /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher/publisher_node.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+[0.554s] copying /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build/lib/velocity_publisher/__init__.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher
+[0.554s] byte-compiling /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher/publisher_node.py to publisher_node.cpython-310.pyc
+[0.555s] byte-compiling /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher/__init__.py to __init__.cpython-310.pyc
+[0.555s] running install_data
+[0.555s] creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index
+[0.555s] creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index
+[0.555s] creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index/packages
+[0.555s] copying resource/velocity_publisher -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/ament_index/resource_index/packages
+[0.555s] copying package.xml -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher
+[0.555s] creating /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher/launch
+[0.555s] copying launch/start_and_configure.launch.py -> /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/share/velocity_publisher/launch
+[0.555s] running install_egg_info
+[0.556s] Copying build/velocity_publisher/velocity_publisher.egg-info to /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages/velocity_publisher-0.0.0-py3.10.egg-info
+[0.557s] running install_scripts
+[0.572s] Installing cmd_vel_pub script to /home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/velocity_publisher
+[0.572s] writing list of installed files to '/home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/install.log'
+[0.587s] Invoked command in '/home/dere/humble_ws/src/velocity_publisher' returned '0': PS1=[34mdere@acer[0m \W$ PYTHONPATH=/home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dere/humble_ws/src/velocity_publisher/install/velocity_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/velocity_publisher build --build-base /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/build install --record /home/dere/humble_ws/src/velocity_publisher/build/velocity_publisher/install.log --single-version-externally-managed install_data
